@@ -1,0 +1,8 @@
+extends: substitution
+message: "请使用标准术语 '%s' 而不是 '%s'。"
+level: error
+ignorecase: true
+swap:
+  Robot: Bot
+  Sensor: Detector
+  Firmware: Softcode
